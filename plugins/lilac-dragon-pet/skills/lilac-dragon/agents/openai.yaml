@@ -1,0 +1,6 @@
+interface:
+  display_name: "Lilac Dragon Importer"
+  short_description: "Use your own local pet atlas, without uploading it."
+  default_prompt: "Help me check a local sprite sheet before installing it."
+policy:
+  allow_implicit_invocation: false
