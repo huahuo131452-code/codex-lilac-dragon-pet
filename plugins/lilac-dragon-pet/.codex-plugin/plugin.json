@@ -1,0 +1,13 @@
+{
+  "name": "lilac-dragon-pet",
+  "version": "1.0.0",
+  "description": "An unofficial offline importer for your own compatible sprite atlas. No artwork included.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lilac Dragon Importer",
+    "shortDescription": "Verify or import a local PNG as a desktop pet.",
+    "longDescription": "Bring your own compatible atlas. No artwork included. No automatic installation, selection, or download.",
+    "brandColor": "#7766B1",
+    "category": "Productivity"
+  }
+}
